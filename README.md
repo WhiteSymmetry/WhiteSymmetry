@@ -416,6 +416,8 @@ Keçeci, M. (2025). Quantum Error Correction Codes and Their Impact on Scalable 
 
 Keçeci, M. (2025). Nanoscale Quantum Computers Fundamentals, Technologies, and Future Perspectives. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15493024
 
+Keçeci, M. (2025). Nano Ölçekli Kuantum Bilgisayarlar: Temeller, Teknolojiler ve Gelecek Perspektifleri. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.17306511
+
 Keçeci, M. (2025). Investigating Layered Structures Containing Weyl and Majorana Fermions via the Stratum Model. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15489074
 
 Keçeci, M. (2025). Diversity of Keçeci Numbers and Their Application to Prešić-Type Fixed-Point Iterations: A Numerical Exploration. Open Science Articles (OSAs), Zenodo. https://doi.org/10.5281/zenodo.15481711
